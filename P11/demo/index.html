@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="no">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<base href="../">
+<title>P11 Naturarv Nord | PALT</title>
+<meta name="description" content="P11 i PALTs 25 arealinnspill: Naturarv Nord. Hele søknaden, kart, konsekvenser og vedlegg.">
+<style>
+:root{--bg:#f7f4ee;--card:#fff;--ink:#1b2a23;--muted:#55645b;--line:#e3ddd2;--red:#9e1b22;--green:#1e5a3c;--gold:#b8892b;--btn:#1e5a3c;--btnink:#fff}
+@media (prefers-color-scheme:dark){:root{--bg:#0f1714;--card:#17211d;--ink:#eef2ee;--muted:#a8b5ad;--line:#26332d;--red:#e0605f;--green:#5fbf8a;--gold:#e2b75c;--btn:#2f7d55;--btnink:#fff}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.wrap{max-width:560px;margin:0 auto;padding:0 16px 48px}
+.band{height:10px;background:repeating-linear-gradient(90deg,var(--red) 0 22px,var(--green) 22px 44px,var(--gold) 44px 52px)}
+.snow{text-align:center;color:var(--gold);letter-spacing:.6em;font-size:.95rem;margin:10px 0 0}
+.hero{position:relative;margin:12px 0 0;border-radius:16px;overflow:hidden}
+.hero img{width:100%;height:auto;display:block;min-height:220px;object-fit:cover}
+html,body{overflow-x:hidden}
+p,li,.btn span{overflow-wrap:anywhere}
+.hero .lbl{position:absolute;left:16px;bottom:14px;right:16px;color:#fff;text-shadow:0 2px 10px rgba(0,0,0,.7)}
+.hero .lbl b{display:block;font-size:1.65rem;line-height:1.15}
+.tag{display:inline-block;background:var(--red);color:#fff;font-weight:700;font-size:.8rem;letter-spacing:.06em;border-radius:99px;padding:3px 11px;margin-bottom:6px}
+h2{font-size:1.25rem;margin:30px 0 10px;display:flex;gap:8px;align-items:center}
+h2::before{content:"✦";color:var(--gold)}
+p{margin:0 0 12px}
+.lead{font-size:1.1rem;margin-top:18px}
+.btn{display:flex;align-items:center;gap:12px;width:100%;min-height:60px;margin:10px 0;padding:14px 18px;border-radius:16px;background:var(--btn);color:var(--btnink);text-decoration:none;font-weight:700;font-size:1.05rem}
+.btn small{display:block;font-weight:400;opacity:.85;font-size:.85rem}
+.btn.alt{background:var(--card);color:var(--ink);border:2px solid var(--line)}
+.btn:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.ico{font-size:1.5rem;width:30px;text-align:center}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 16px;margin:10px 0}
+video,figure img{width:100%;border-radius:14px;display:block;background:#000}
+figure{margin:12px 0}
+figcaption{color:var(--muted);font-size:.85rem;margin-top:6px}
+.warn{border-left:5px solid var(--red)}
+ul{padding-left:20px;margin:6px 0}
+li{margin:4px 0}
+.foot{color:var(--muted);font-size:.85rem;margin-top:34px;border-top:1px solid var(--line);padding-top:14px}
+.tag.wip{background:#6b7280}.note{color:var(--muted);font-size:.9rem}
+.motto{display:block;font-weight:700;color:var(--red);letter-spacing:.02em}
+.printbtn{border:0;cursor:pointer;font:inherit;text-align:left}
+.sok{margin-top:26px;border-top:3px solid var(--green);padding-top:6px}
+.sok-head{margin:8px 0 6px}.sok-til{font-size:.9rem;color:var(--muted);margin:0 0 8px}
+.sok-h1{font-size:1.45rem;line-height:1.2;margin:4px 0 8px}.sok-type,.sok-status{margin:0 0 6px}
+h2.sok-h2::before{content:none}h2.sok-h2{font-size:1.15rem;border-bottom:1px solid var(--line);padding-bottom:4px}
+.sok-t{width:100%;border-collapse:collapse;font-size:.95rem;margin:6px 0 10px}
+.sok-t th{text-align:left;vertical-align:top;width:34%;padding:6px 8px 6px 0;color:var(--muted);font-weight:600}
+.sok-t td{padding:6px 0;vertical-align:top}.sok-t tr{border-bottom:1px solid var(--line)}
+.m-man{background:#fde68a;color:#7c2d12;font-weight:700;padding:0 4px;border-radius:4px}
+.m-vur{background:#dbeafe;color:#1e3a8a;font-weight:700;padding:0 4px;border-radius:4px}
+.m-åpe{background:#ede9fe;color:#4c1d95;font-weight:700;padding:0 4px;border-radius:4px}
+.sok-fig{break-inside:avoid}
+.sok blockquote{margin:6px 0 10px;padding:6px 12px;border-left:4px solid var(--gold);background:var(--card);font-style:italic}
+.sok h4{margin:10px 0 4px;font-size:1rem}.sok-sign{margin-top:28px}
+@media print{
+ :root{--bg:#fff;--card:#fff;--ink:#000;--muted:#333;--line:#bbb}
+ body{background:#fff;color:#000;font:10.5pt/1.45 "Segoe UI",Arial,sans-serif}
+ .noprint,.band,.snow,video,.btn{display:none !important}
+ .wrap{max-width:none;padding:0}
+ .sok{margin:0;border:0}
+ h2.brk{break-before:page}
+ h2.sok-h2{break-after:avoid}
+ .sok-fig img{max-height:120mm;width:auto;max-width:100%;margin:0 auto;border-radius:0}
+ figure,tr,.card,.sok-sign{break-inside:avoid}
+ h3{break-after:avoid}
+ .card{border:1px solid #999;background:#fff}
+ a[href^="http"]::after,a[href^="mailto"]::after{content:" (" attr(href) ")";font-size:9pt;color:#333}
+ .m-man,.m-vur,.m-åpe{border:1px solid #000;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+ .foot{display:none !important}
+}
+</style>
+<style>@page{size:A4;margin:16mm 15mm 18mm 15mm;@bottom-center{content:"Innspill P11 · side " counter(page) " av " counter(pages);font:9pt system-ui,sans-serif;color:#444}}</style>
+</head>
+<body>
+<div class="band noprint" aria-hidden="true"></div>
+<div class="wrap">
+<p class="snow noprint" aria-hidden="true">❄ ❄ ❄</p>
+<div class="hero noprint"><img src="demo/web/hero.webp" width="1600" height="900" alt="Naturarv Nord, illustrasjon eller foto fra innspillet"><div class="lbl"><span class="tag">P11 · UTKAST</span><b>Naturarv Nord</b>Kvænnes, Nordreisa</div></div>
+<p class="lead noprint"><span class="motto">Fra tanke til whaow.</span> Mange tenker at kulturarven vår ikke synes i landskapet. Naturarv Nord kan løfte fram natur og historie, og fortelle om den.</p>
+<button class="btn printbtn noprint" type="button" onclick="window.print()"><span class="ico">🖨</span><span>Skriv ut søknaden<small>Hele søknaden på A4, med kart og vedlegg</small></span></button>
+<a class="noprint btn alt" href="demo/P11_soknad_utskrift.pdf"><span class="ico">📄</span><span>Last ned søknaden som PDF<small>Samme innhold som utskriften</small></span></a>
+<article class="sok" aria-label="Søknaden"><header class="sok-head"><p class="sok-til">Til: Nordreisa kommune, Utvikling (plan og byggesak), Postboks 174, 9156 Storslett. postmottak@nordreisa.kommune.no</p><h1 class="sok-h1">P11: Naturarv Nord</h1><p class="sok-type"><b>Spor A: arealinnspill.</b> Arealinnspill til kommuneplanens arealdel 2027-2030 (planID 2025001). Fylt ut etter kommunens skjema «Dokument for grovsiling av arealinnspill».</p><p class="sok-status">Status: <b>UTKAST</b>, 28.11.2026. Ikke sendt.</p></header>
+<h2 class="sok-h2">1. Forslagsstiller og kontakt</h2><table class="sok-t"><tr><th>Forslagsstiller</th><td>Vivi-Ann Sandnes, PALT (Polar Arena Land Trust)</td></tr><tr><th>E-post</th><td>vivi-ann@polararena.no</td></tr><tr><th>Telefon</th><td>905 08 660</td></tr><tr><th>Grunneier</th><td>Ja, ifølge forslagsstiller. <span class="m-man">MANGLER</span>: grunnbok.</td></tr></table>
+<h2 class="sok-h2">2. Eiendom og gjeldende plan</h2><table class="sok-t"><tr><th>Eiendom</th><td>Gnr. 12 bnr. 1. Teigen ved Kvænnes og Veibakken er 127 471 m² (kommunekart). Alle teiger til sammen 1 497 568 m². Matrikkelen viser aktive festekontrakter.</td></tr><tr><th>Gjeldende plan</th><td>Kommuneplanens arealdel 2014-2026, planID 19422007KPA. Kanten av eiendommen berøres av Rovdas gravlund (2018_003), gang- og sykkelveg ved Rovdas (19422005_005) og Boligområde Rovdas 1 og 2 (19421986_001).</td></tr><tr><th>Arealformål i dag</th><td><span class="m-vur">VURDERING</span>: trolig LNFR på Veibakken-feltet. Må bekreftes i planregisterets kart.</td></tr></table>
+<h2 class="sok-h2">3. Hva det søkes om</h2><table class="sok-t"><tr><th>Type</th><td>Arealinnspill</td></tr><tr><th>Ønsket formål / tiltak</th><td>Et formidlingslag knyttet til utviklingen på Kvænnes. Foreslås som del av planen for Kvænnes.</td></tr></table>
+<h2 class="sok-h2">4. Beskrivelse og begrunnelse</h2><p>Et formidlingslag knyttet til utviklingen på Kvænnes. Foreslås som del av planen for Kvænnes.</p>
+<h2 class="sok-h2 brk">5. Kart</h2><figure class="sok-fig"><img src="demo/web/kart1.webp" width="1600" height="819" alt="Kart 1: EiendomGr.nr.12 Br.nr.1"><figcaption>Kart 1. EiendomGr.nr.12 Br.nr.1. Kilde: Norkart, kommunekart Nordreisa (søk på eiendom), målestokk i kartet.</figcaption></figure><figure class="sok-fig"><img src="demo/web/kart2.webp" width="1090" height="670" alt="Kart 2: Kvænnes 1"><figcaption>Kart 2. Kvænnes 1. Kilde: skjermbilde, kilden står i kilder.md.</figcaption></figure><figure class="sok-fig"><img src="demo/web/kart3.webp" width="1327" height="823" alt="Kart 3: Kvænnes-Utbyggingskart1Byggetrinn-Målsatt"><figcaption>Kart 3. Kvænnes-Utbyggingskart1Byggetrinn-Målsatt. Kilde: skjermbilde, kilden står i kilder.md.</figcaption></figure>
+<h2 class="sok-h2 brk">7. Konsekvenser og hensyn</h2><table class="sok-t"><tr><th>Kulturminner</th><td>Ingen registrert på eiendommen.</td></tr><tr><th>Strandsone</th><td>Gjelder sjøteigene, ikke Veibakken-feltet ved E6 (<span class="m-vur">VURDERING</span>).</td></tr><tr><th>Naturfare</th><td><span class="m-man">MANGLER</span>: kvikkleire og marin leire (NVE Atlas).</td></tr><tr><th>Reindrift</th><td>Registrert (Landbruksdirektoratet).</td></tr><tr><th>Landbruk</th><td>I eller nær fulldyrka og dyrkbar jord. <span class="m-man">MANGLER</span>: om selve tiltaksarealet er dyrka jord.</td></tr><tr><th>Naturmangfold</th><td>Eiendommen berører Reisautløpet naturreservat (Statsforvalteren). Trolig sjøteigen ved elveutløpet, må bekreftes i kart. 42 fuglearter registrert, flere rødlistet.</td></tr></table><p class="note">Kilde: Placepoint, rapporten «Regulering og områdeutnyttelse» (Kartverket, Riksantikvaren, Miljødirektoratet, Nibio, Landbruksdirektoratet, NVE), hentet 28.11.2026.</p>
+<h2 class="sok-h2">8. Vedlegg</h2><ol><li>Kart: EiendomGr.nr.12 Br.nr.1.png</li><li>Kart: Kvænnes 1.png</li><li>Kart: Kvænnes-Utbyggingskart1Byggetrinn-Målsatt.PNG</li><li>Kilde: P11-naturarv-nord.html</li><li>Kilde: PP_12-1_regulering_2026-11-28.md</li><li>kilder.md (opprinnelse for alle filer)</li></ol>
+<h2 class="sok-h2">9. Det som fortsatt mangler</h2><div class="card warn"><ul><li>VIKTIG: avklaring med kommunen om BGU 2 (framtidig grav- og urnelund) som dekker ca. 84 % av 12/1-teigen nord for E6. Se Avklaringer før innsending.</li><li>Kvikkleire og marin leire (NVE Atlas)</li><li>Om selve tiltaksarealet er dyrka jord</li></ul></div>
+<p class="sok-sign">Nordreisa, ____________ (dato)<br><br>______________________________<br>Vivi-Ann Sandnes, forslagsstiller</p>
+<h2 class="sok-h2">10. Avklaringer fra kildegjennomgangen 28.11.2026</h2>
+<p class="note">Funn fra kommunens egne dokumenter og PALTs kildefiler. Sitater fra kommunen er ordrett, med side. VURDERING er forslagsstillers egen vurdering.</p>
+<h3>Driftsutvalget 15.06.2026, PS 44/26</h3><p><b>Funnet lokalt, men ikke som egen møteprotokoll.</b> Saksframlegget med behandling, voteringer og vedtak fra driftsutvalget 15.06.2026 ligger her:</p>
+<p>`Kommune Sjakk Matt\Kommuneplanens_Arealdel_Gjennomgang_av_innspill_og_planvask_119119_5_A_2729287.pdf` (4 sider, endret 05.11.2026). Vår ref. 25/557-48, saksbehandler Ørjan Knapstad, dato 03.06.2026, «PS 44/26 Driftsutvalget 15.06.2026».</p>
+<p>Den ligger IKKE i `02 - PALT\Kommunens-prioriteringer-2026-11-05\Kildedokumenter\`. Der finnes bare kontrollutvalgets protokoll 18.03.2026. En egen, signert møteprotokoll for hele driftsutvalgsmøtet 15.06.2026 er ikke funnet: MANGLER.</p>
+<p><b>Saken:</b> «Kommuneplanens Arealdel, Gjennomgang av innspill og planvask. ORIENTERING, Grunnlag for diskusjon» (s. 1). Kommunedirektørens innstilling: «Saken tas til orientering» (s. 2).</p>
+<p><b>Det som gjelder 12/1 og Kvænnes (s. 3 og 4).</b> Under «Behandling», forslag fra Sigbjørn Hansen (Industri- og Næringspartiet), ordrett:</p>
+<blockquote>«Forslag til næringsaral</blockquote>
+<blockquote>Gorosomoan, øst-siden av vei</blockquote>
+<blockquote>GBNR 12/1 og 11/10</blockquote>
+<blockquote>sørlige del av Kvennes, rett nord for 11/10 12/1</blockquote>
+<p>Votering nr. 8 (s. 4): «For: 7 stemmer (100%)», «Forslag fra Sigbjørn Hansen (INP), enstemmig vedtatt.» Samme tekst står under «DRU - 44/26 vedtak» (s. 4), som avsluttes med «Saken tas til orientering».</p>
+<ul>
+<li>VURDERING: Driftsutvalget har enstemmig bedt om at næringsareal på gnr. 12/1 og 11/10, «sørlige del av Kvennes», tas med videre i arealplanarbeidet. Dette er et politisk signal i en orienteringssak. Vedtaksmyndighet for kommuneplanens arealdel er kommunestyret (pbl. § 11-15, jf. saksframlegg 25/557-43 s. 1). Nøyaktig avgrensning av «sørlige del av Kvennes» står ikke: MANGLER. Hvilket område «Gorosomoan» er, står ikke: MANGLER.</li>
+<li>Ingen annen PALT- eller Sandnes-sak er nevnt i behandlingen.</li>
+</ul>
+<p>---</p>
+<h3>Kommunens grovsiling (sak 25/557-43), ordrett</h3><p><b>Kilder</b></p>
+<ul>
+<li>Sammenslått PDF, 287 sider: `01 - Nytt\Kommunen 1\v-9a1e9dfc__3f01__4df5__a599__d213d4fbfca2-117144_1_A!d-1000055564!nwOtTG.pdf` (endret 14.05.2026). Identisk kopi i `Kvænnes Utvikling\Arealinnspill og regulering\`. Sidetall under er PDF-sider.</li>
+<li>Uttrekket `02 - PALT\Kommunens-prioriteringer-2026-11-05\Grovsiling_alle_68_vurderinger.xlsx`. Skjemanumrene under er regnearkets numre. Innholdet stemmer med PDF-en.</li>
+<li>Saksframlegg 25/557-43 (12.05.2026): `01 - Nytt\Kommunen 1\Medvirkning - Arealinnspill til konsekvensutredning, og planvask av eksisterende areal - Kommuneplanens arealdel 2027.pdf`. Tabell 1.1 der har EGEN nummerering (1-66), ulik regnearkets.</li>
+<li>Gjeldende KPA-bestemmelser 2014-2026: `02 - PALT\Kommunens-prioriteringer-2026-11-05\Kildedokumenter\Fra-kommunens-nettside\5435 Kommuneplanens arealdel bestemmelser 2014 - 2026.pdf`.</li>
+</ul>
+<h4>Svar på hovedspørsmålet</h4>
+<p>Begge deler står i grovsilingen, men i ulike skjema og om ulike innspill:</p>
+<p>1. <b>«Uaktuell» gjelder innspill 10 «Kvænnes Eco-Park» i skjema 29.</b> Kommunens merknad til innspill 10, ordrett (s. 127): «Kreve kartutsnitt og foreta grovsiling? Uaktuell.» Skjemaet har ingen utfylt samlet vurdering: feltet «Oppsummerende kommentar» står med malteksten «Klikk eller trykk her for å skrive inn tekst.» (s. 129). Alle vurderingsfelt i del 4 og 5 er tomme (s. 128-129). Regnearket har heller ingen konklusjon for skjema 29.</p>
+<p>2. <b>«BN 13 med plankrav» gjelder skjema 50, Polar Arena på Veibakken (gnr. 12/1)</b>, ikke Kvænnes Eco-Park. BN13 nevnes også i skjema 29, men da om innspill 3 (veksthus på Veibakken).</p>
+<p>VURDERING: Forprosjektet (S3) har rett i at innspill 10 er merket «Uaktuell». Høringsutkastet (S12) har rett i at grovsilingen beskriver et område på 12/1 som næringsareal BN13 med plankrav, men det er Veibakken-innspillet. Om Kvænnes ECO Park (sone 1-3 nord for E6) ligger innenfor BN13, står ikke i grovsilingen. Kart over BN13 er ikke kontrollert: MANGLER.</p>
+<h4>Skjema 29 (s. 125-129), ref. «25/2173 - F2C-5T8», Vivi-Ann Sandnes, 10 innspill</h4>
+<p>Gbnr. oppgitt: «Gnr 4 Bnr 2, Gnr 12 Bnr 1, Gnr 13 Bnr 172-173-174-175, Gnr 65 Bnr 68 og 124, Gnr 65 Bnr 7» (s. 127).</p>
+<ul>
+<li>Innspill 3, veksthus på Veibakken, 12/1 (s. 125): «Dersom det er i LNFR-formålet trengs det trolig ikke endres arealformål? Er det i deler av BN13 som er næringsvirksomhet så kan det undersøkes.»</li>
+<li>Innspill 4, FoU-område, 12/1 (s. 126): «Kreve kartutsnitt? Ja.»</li>
+<li>Innspill 7, Nordkjosnes, serveranlegg i fjell og energipark (s. 126): «Kreve kartutsnitt og behandle i KU? Avslag. Ikke i planprogram.» (Relevant for P07, se B.)</li>
+<li>Innspill 8, Nordkjosnes, turisme og bobilcamp (s. 126): «Kreve kartutsnitt og foreta grovsiling? Krev Kartutsnitt.»</li>
+<li>Innspill 10, Kvænnes Eco-Park (s. 126-127): «Kreve kartutsnitt og foreta grovsiling? Uaktuell.»</li>
+<li>Oppsummerende kommentar (s. 129): tom (malteksten står).</li>
+</ul>
+<h4>Skjema 50 (s. 212-215), ref. «25/2173 - CBX-Z6S», Polar Arena, gnr. 12/1, grunneier: «Ja»</h4>
+<ul>
+<li>Saksbehandlers kommentar (s. 212): «Innspillet må vurderes i reguleringsplansammenheng. Det markerte området (blå «trekant») er avsatt som BN 13.»</li>
+<li>Arealformål valgt i skjemaet (s. 212): «fritids- og turistformål».</li>
+<li>Oppsummerende kommentar (s. 215), ordrett: «BN 13 har allerede et plankrav og arealformål næringfsbebyggelse. Det vurderes at det å splitte opp området som har aktivt næringsvirksomhet og plankrav med et nytt formål ikke vil være god overordnet planlegging. Innspillet vurderes å ikke tas med videre i KU. Videre er det ønsket oppstartsmøte med kommunen angående deler av BN 13.»</li>
+<li>I saksframlegg 25/557-43, tabell 1.1 (s. 6), er dette trolig innspill nr. 49: «Vivi-Ann Sandnes, Fritids- og turistformål, 12/1, Veibakken, Nei». VURDERING (koblingen er gjort på gbnr., sted og formål).</li>
+</ul>
+<h4>Skjema 49 (s. 208-211), ref. «25/2173 - J75-LRV», gnr. 12/1</h4>
+<p>Gjelder konseptet for en helårs mobilitetskorridor i Nord-Norge (P25, se C). Kommunens sammendrag nevner Kvænnes-området som mulig lokal node. Oppsummerende kommentar (s. 211), ordrett: «Innspillet vil bli omtalt slik at det vil være å finne i plandokumentene og dermed være presentert for politikerne i Nordreisa, men innspillet vurderes å ikke være konkret arealinnspill/bestemmelser til rulleringen. Innspillet vil da ikke bli nærmere vurdert i KU.»</p>
+<h4>Skjema 52, 53 og 54: Vivi-Ann Sandnes, uten gbnr. og uten sammendrag</h4>
+<p>Alle tre har «gnr.,bnr.» og malteksten «Skriv inn og oppsummer hva arealinnspillet gjelder». Hva de gjelder, går ikke fram av grovsilingen: MANGLER.</p>
+<ul>
+<li>Skjema 52 (s. 220-222), ref. «25/2173 - R44-Y33», konklusjon (s. 222): «Innspillet vurderes som mangelfult og vurderes ikke nærmere. Det mangler kartustnitt og er uryddig som vil kreve unødvendig mye kapasitet av kommunen.»</li>
+<li>Skjema 53 (s. 223-225), ref. «25/2173 - LMQ-PG7», konklusjon (s. 225): «Det foreligger ikke ettersendt kart og innspillene er ikke i tråd med innspillsveilederen. Vurderes ikke nærmere i KU.»</li>
+<li>Skjema 54 (s. 226-228), ref. «25/2173 - Y3V-8LG», konklusjon (s. 228): «Innspillet vurderes å ikke være i tråd med innspillsveilederen og vurderes ikke nærmere.»</li>
+</ul>
+<h4>Andre skjema som nevner 12/1</h4>
+<ul>
+<li>Skjema 42 (s. 180-183), snøskuterløyper, gbnr. «12/1, 4/2, 65/68,124». Konklusjon (s. 183): «Innspillet tas til orientering. Skuterløyper vil tas i plankartet. Statsforvalteren ber om dette.»</li>
+<li>Skjema 43 (s. 184-187), norrøn gudepark, gbnr. «4/2, 12/1, 65/68, 124». Konklusjon (s. 187): «Innspillet vurderes nærmere med NTPE, og innspillet vurderes som mangelfullt og tas ikke med i KU.»</li>
+</ul>
+<h4>Saksframlegg 25/557-43 om Vivi-Ann Sandnes sine innspill (s. 2), ordrett</h4>
+<p>«Sandnes Fjord Camping v/Vivi-Ann Sandnes har et eget dokument «Innspill fra Sandnes Fjord Camping, Sammenslått» på 173 sider. Det er sendt over flere innspill. Ett innspill vurderes å ta med i KU fra administrasjonens side. Dette gjelder utvidelse av Sandnes Fjord Camping og er arealinnspill markert med nummer 66. De resterende innspillene vurderes som ikke i tråd med innspillveilederen der det ikke er tilstrekkelige opplysninger/kart som er gode nok til å foreta tilstrekkelige vurderinger til grovsilingen. Videre er det innspill som tas til orientering, eller bør tas gjennom reguleringsplanendring.»</p>
+<h4>BN13 i gjeldende KPA (5435, s. 42), ordrett</h4>
+<p>«I områder som på plankartet er vist som næringsbebyggelse, kan arbeid og tiltak som nevnt i lovens § 20-1, samt fradeling til slike formål, ikke finne sted før det foreligger godkjent reguleringsplan.» Listen omfatter «BN 13». Hvor BN13 ligger på kartet, står ikke i bestemmelsene: MANGLER.</p>
+<p>---</p>
+<h3>Arealdelen 2014: BN 13, statlig sikret friluftsområde og stedsnavn</h3><p>Kilde: Kommuneplanens arealdel 2014, planbeskrivelse (19422007KPA_Planbeskrivelsen_pr28012015.pdf, arealplaner.no/nordreisa5544), lest 28.11.2026.</p>
+<ul>
+<li><b>BN 13</b> står i arealtabellen som «BN 13 Storslett nord 1300 Næringsbebyggelse Framtidig» (s. 35). Bestemmelsene sier at det for BN 01 til BN 19 kreves godkjent reguleringsplan før utbygging (bestemmelser s. 42). Nøyaktig avgrensning står bare i plankartet. Plankartet (DiBK nasjonal arealplanbase, sjekket 28.11.2026) viser at BN 13 er et lite felt på ca. 14 100 m² ved E6 mot Veibakken, ca. 75 m sør for 12/1-teigen nord for E6. BN 13 dekker altså ikke Kvænnes-teigen.</li>
+<li><b>Statlig sikret friluftsområde:</b> «I Nordreisa har vi per i dag to statlige sikra friluftsområder, Kvennes og Goppa» (s. 29). Kvænnes friluftsområde har egen kommunedelplan og tiltaksplan, vedtatt sak 6/09, 19.3.2009 (s. 41), og en forvaltningsplan for statlig sikret friluftsområde (s. 13). VURDERING: dette er en vesentlig interesse for alle Kvænnes-innspillene. Naturbase (28.11.2026): friluftsområdet «Kipperneset (Kvænnes)» overlapper ikke 12/1, og korteste avstand til teigen nord for E6 er ca. 228 m. Det bør likevel omtales i planinitiativet (ferdsel, adkomst og naturreservatet).</li>
+<li><b>Gorosomoen:</b> Kartverkets stedsnavnregister har «Gorosomoen» (mo) ca. 2 km sør for Storslett sentrum. Planbeskrivelsen nevner «travpark, flerbruksanlegg ved Gorosomoen» (s. 17) og «Område ved Gorosomoan» som vurdert areal (s. 15). VURDERING: «Gorosomoan» i vedtaket fra driftsutvalget er dette stedet, ikke Kvænnes.</li>
+<li><b>Kvennes/Kvænnes:</b> stedsnavnregisteret har gården «Kvennes» (også «Kvænnes») nord for Storslett. VURDERING: «sørlige del av Kvennes» i vedtaket er trolig området mot gnr. 12/1, men må bekreftes med kommunen.</li>
+<li><b>Plan-ID 2019002 (KLADD):</b> arealplaner.no har 2019_002 «Reguleringsendring - Hytterog reiselivsanlegg Spåkenes 79/1», planlegging igangsatt. Den gjelder ikke Kvænnes. Antakelsen i KLADD-dokumentet er feil.</li>
+</ul>
+<h3>Avklaringer før innsending</h3><ul><li>VIKTIG: Ca. 84 % av 12/1-teigen nord for E6 (ca. 138 000 av 164 700 m²) ligger i BGU 2, framtidig grav- og urnelund i kommuneplanens arealdel 2014 (19422007KPA, DiBK nasjonal arealplanbase). Bare ca. 26 600 m² av teigen ligger utenfor. Innspillet må enten legges der, eller kommunen må bes om å flytte eller krympe gravlundsformålet i den nye arealplanen. Avklares med kommunen før innsending.</li><li>Det statlig sikrede friluftsområdet Kipperneset (Kvænnes), FS00000394, overlapper ikke 12/1. Korteste avstand er ca. 228 m (Miljødirektoratet, Naturbase). Ferdsel, adkomst via Badevegen og Reisaelvutløpet naturreservat bør likevel omtales.</li><li>BN 13 (næringsbebyggelse, ca. 14 100 m²) ligger ca. 75 m sør for teigen og dekker den ikke. BN 13 kan derfor ikke brukes som grunnlag for næring på Kvænnes-teigen.</li><li>Kilde: kartnotat og kart om friluftsområdet, BN 13 og BGU 2, målt av Torstein 28.11.2026 (Naturbase, DiBK nasjonal arealplanbase, Kartverket matrikkel). At ECO Park ligger på teigen nord for E6, er <span class="m-vur">VURDERING</span> ut fra kartskissen «Utbyggingskart 1. byggetrinn».</li></ul></article>
+<section class="noprint"><h2>Video</h2>
+<div class="card"><p style="margin:0">🎬 <b>Video kommer.</b> Presentasjonen lages først, og Geir godkjenner den før stemme og video.</p></div>
+<h2>Kontakt</h2><a class="btn" href="mailto:vivi-ann@polararena.no"><span class="ico">✉</span><span>Vivi-Ann Sandnes, PALT<small>vivi-ann@polararena.no</small></span></a><a class="btn alt" href="tel:+4790508660"><span class="ico">☎</span><span>Ring 905 08 660</span></a></section>
+<p class="foot">Utkast fra PALT (Polar Arena Land Trust), 28.11.2026. Ikke sendt til kommunen. Kildene står i kilder.md i mappen «P11 Naturarv Nord».</p>
+</div>
+</body>
+</html>

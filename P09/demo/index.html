@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="no">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<base href="../">
+<title>P09 Servicenode | PALT</title>
+<meta name="description" content="P09 i PALTs 25 arealinnspill: Servicenode. Hele søknaden, kart, konsekvenser og vedlegg.">
+<style>
+:root{--bg:#f7f4ee;--card:#fff;--ink:#1b2a23;--muted:#55645b;--line:#e3ddd2;--red:#9e1b22;--green:#1e5a3c;--gold:#b8892b;--btn:#1e5a3c;--btnink:#fff}
+@media (prefers-color-scheme:dark){:root{--bg:#0f1714;--card:#17211d;--ink:#eef2ee;--muted:#a8b5ad;--line:#26332d;--red:#e0605f;--green:#5fbf8a;--gold:#e2b75c;--btn:#2f7d55;--btnink:#fff}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.wrap{max-width:560px;margin:0 auto;padding:0 16px 48px}
+.band{height:10px;background:repeating-linear-gradient(90deg,var(--red) 0 22px,var(--green) 22px 44px,var(--gold) 44px 52px)}
+.snow{text-align:center;color:var(--gold);letter-spacing:.6em;font-size:.95rem;margin:10px 0 0}
+.hero{position:relative;margin:12px 0 0;border-radius:16px;overflow:hidden}
+.hero img{width:100%;height:auto;display:block;min-height:220px;object-fit:cover}
+html,body{overflow-x:hidden}
+p,li,.btn span{overflow-wrap:anywhere}
+.hero .lbl{position:absolute;left:16px;bottom:14px;right:16px;color:#fff;text-shadow:0 2px 10px rgba(0,0,0,.7)}
+.hero .lbl b{display:block;font-size:1.65rem;line-height:1.15}
+.tag{display:inline-block;background:var(--red);color:#fff;font-weight:700;font-size:.8rem;letter-spacing:.06em;border-radius:99px;padding:3px 11px;margin-bottom:6px}
+h2{font-size:1.25rem;margin:30px 0 10px;display:flex;gap:8px;align-items:center}
+h2::before{content:"✦";color:var(--gold)}
+p{margin:0 0 12px}
+.lead{font-size:1.1rem;margin-top:18px}
+.btn{display:flex;align-items:center;gap:12px;width:100%;min-height:60px;margin:10px 0;padding:14px 18px;border-radius:16px;background:var(--btn);color:var(--btnink);text-decoration:none;font-weight:700;font-size:1.05rem}
+.btn small{display:block;font-weight:400;opacity:.85;font-size:.85rem}
+.btn.alt{background:var(--card);color:var(--ink);border:2px solid var(--line)}
+.btn:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.ico{font-size:1.5rem;width:30px;text-align:center}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 16px;margin:10px 0}
+video,figure img{width:100%;border-radius:14px;display:block;background:#000}
+figure{margin:12px 0}
+figcaption{color:var(--muted);font-size:.85rem;margin-top:6px}
+.warn{border-left:5px solid var(--red)}
+ul{padding-left:20px;margin:6px 0}
+li{margin:4px 0}
+.foot{color:var(--muted);font-size:.85rem;margin-top:34px;border-top:1px solid var(--line);padding-top:14px}
+.tag.wip{background:#6b7280}.note{color:var(--muted);font-size:.9rem}
+.motto{display:block;font-weight:700;color:var(--red);letter-spacing:.02em}
+.printbtn{border:0;cursor:pointer;font:inherit;text-align:left}
+.sok{margin-top:26px;border-top:3px solid var(--green);padding-top:6px}
+.sok-head{margin:8px 0 6px}.sok-til{font-size:.9rem;color:var(--muted);margin:0 0 8px}
+.sok-h1{font-size:1.45rem;line-height:1.2;margin:4px 0 8px}.sok-type,.sok-status{margin:0 0 6px}
+h2.sok-h2::before{content:none}h2.sok-h2{font-size:1.15rem;border-bottom:1px solid var(--line);padding-bottom:4px}
+.sok-t{width:100%;border-collapse:collapse;font-size:.95rem;margin:6px 0 10px}
+.sok-t th{text-align:left;vertical-align:top;width:34%;padding:6px 8px 6px 0;color:var(--muted);font-weight:600}
+.sok-t td{padding:6px 0;vertical-align:top}.sok-t tr{border-bottom:1px solid var(--line)}
+.m-man{background:#fde68a;color:#7c2d12;font-weight:700;padding:0 4px;border-radius:4px}
+.m-vur{background:#dbeafe;color:#1e3a8a;font-weight:700;padding:0 4px;border-radius:4px}
+.m-åpe{background:#ede9fe;color:#4c1d95;font-weight:700;padding:0 4px;border-radius:4px}
+.sok-fig{break-inside:avoid}
+.sok blockquote{margin:6px 0 10px;padding:6px 12px;border-left:4px solid var(--gold);background:var(--card);font-style:italic}
+.sok h4{margin:10px 0 4px;font-size:1rem}.sok-sign{margin-top:28px}
+@media print{
+ :root{--bg:#fff;--card:#fff;--ink:#000;--muted:#333;--line:#bbb}
+ body{background:#fff;color:#000;font:10.5pt/1.45 "Segoe UI",Arial,sans-serif}
+ .noprint,.band,.snow,video,.btn{display:none !important}
+ .wrap{max-width:none;padding:0}
+ .sok{margin:0;border:0}
+ h2.brk{break-before:page}
+ h2.sok-h2{break-after:avoid}
+ .sok-fig img{max-height:120mm;width:auto;max-width:100%;margin:0 auto;border-radius:0}
+ figure,tr,.card,.sok-sign{break-inside:avoid}
+ h3{break-after:avoid}
+ .card{border:1px solid #999;background:#fff}
+ a[href^="http"]::after,a[href^="mailto"]::after{content:" (" attr(href) ")";font-size:9pt;color:#333}
+ .m-man,.m-vur,.m-åpe{border:1px solid #000;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+ .foot{display:none !important}
+}
+</style>
+<style>@page{size:A4;margin:16mm 15mm 18mm 15mm;@bottom-center{content:"Innspill P09 · side " counter(page) " av " counter(pages);font:9pt system-ui,sans-serif;color:#444}}</style>
+</head>
+<body>
+<div class="band noprint" aria-hidden="true"></div>
+<div class="wrap">
+<p class="snow noprint" aria-hidden="true">❄ ❄ ❄</p>
+<div class="hero noprint"><img src="demo/web/hero.webp" width="1376" height="768" alt="Servicenode, illustrasjon eller foto fra innspillet"><div class="lbl"><span class="tag wip">P09 · UNDER ARBEID</span><b>Servicenode</b>Straumfjordnes (må bekreftes)</div></div>
+<p class="lead noprint"><span class="motto">Fra tanke til whaow.</span> Mange reisende trenger toalett, vann og informasjon underveis. Et lite servicepunkt kan gjøre turen bedre og gi omsetning lokalt.</p>
+<button class="btn printbtn noprint" type="button" onclick="window.print()"><span class="ico">🖨</span><span>Skriv ut søknaden<small>Hele søknaden på A4, med kart og vedlegg</small></span></button>
+<a class="noprint btn alt" href="demo/P09_soknad_utskrift.pdf"><span class="ico">📄</span><span>Last ned søknaden som PDF<small>Samme innhold som utskriften</small></span></a>
+<article class="sok" aria-label="Søknaden"><header class="sok-head"><p class="sok-til">Til: Nordreisa kommune, Utvikling (plan og byggesak), Postboks 174, 9156 Storslett. postmottak@nordreisa.kommune.no</p><h1 class="sok-h1">P09: Servicenode</h1><p class="sok-type"><b>Spor A: arealinnspill.</b> Arealinnspill til kommuneplanens arealdel 2027-2030 (planID 2025001). Fylt ut etter kommunens skjema «Dokument for grovsiling av arealinnspill».</p><p class="sok-status">Status: <b>UNDER ARBEID</b>, 28.11.2026. Ikke sendt.</p></header>
+<h2 class="sok-h2">1. Forslagsstiller og kontakt</h2><table class="sok-t"><tr><th>Forslagsstiller</th><td>Vivi-Ann Sandnes, PALT (Polar Arena Land Trust)</td></tr><tr><th>E-post</th><td>vivi-ann@polararena.no</td></tr><tr><th>Telefon</th><td>905 08 660</td></tr><tr><th>Grunneier</th><td>Ikke relevant (ingen enkelt eiendom).</td></tr></table>
+<h2 class="sok-h2">2. Eiendom og gjeldende plan</h2><table class="sok-t"><tr><th>Eiendom</th><td>Ikke stedfestet. <span class="m-man">MANGLER</span>: plassering og areal.</td></tr></table>
+<h2 class="sok-h2">3. Hva det søkes om</h2><table class="sok-t"><tr><th>Type</th><td>Arealinnspill</td></tr><tr><th>Ønsket formål / tiltak</th><td>Servicenode langs reiselivsruten. Bildeindeksen knytter innspillet til Straumfjordnes (opprinnelig innspill 9: kystturisme, småhytter og servicepunkter). Plassering og areal må bekreftes.</td></tr></table>
+<h2 class="sok-h2">4. Beskrivelse og begrunnelse</h2><p>Servicenode langs reiselivsruten. Bildeindeksen knytter innspillet til Straumfjordnes (opprinnelig innspill 9: kystturisme, småhytter og servicepunkter). Plassering og areal må bekreftes.</p>
+<h2 class="sok-h2 brk">5. Kart</h2><p><span class="m-man">MANGLER</span>: kartutsnitt.</p>
+<h2 class="sok-h2 brk">7. Konsekvenser og hensyn</h2><table class="sok-t"><tr><th>Stedfesting</th><td>Innspillet er ikke stedfestet, så konsekvenser er ikke vurdert.</td></tr></table>
+<h2 class="sok-h2">8. Vedlegg</h2><ol><li>Kilde: P09-service-node-input-9.html</li><li>kilder.md (opprinnelse for alle filer)</li></ol>
+<h2 class="sok-h2">9. Det som fortsatt mangler</h2><div class="card warn"><ul><li>Innspillet er under arbeid. Sted, areal og tiltak må avklares før søknaden kan sendes</li><li>Kartutsnitt med området tegnet inn</li></ul></div>
+<p class="sok-sign">Nordreisa, ____________ (dato)<br><br>______________________________<br>Vivi-Ann Sandnes, forslagsstiller</p></article>
+<section class="noprint"><h2>Video</h2>
+<div class="card"><p style="margin:0">🎬 <b>Video kommer.</b> Presentasjonen lages først, og Geir godkjenner den før stemme og video.</p></div>
+<h2>Kontakt</h2><a class="btn" href="mailto:vivi-ann@polararena.no"><span class="ico">✉</span><span>Vivi-Ann Sandnes, PALT<small>vivi-ann@polararena.no</small></span></a><a class="btn alt" href="tel:+4790508660"><span class="ico">☎</span><span>Ring 905 08 660</span></a></section>
+<p class="foot">Utkast fra PALT (Polar Arena Land Trust), 28.11.2026. Ikke sendt til kommunen. Kildene står i kilder.md i mappen «P09 Servicenode».</p>
+</div>
+</body>
+</html>

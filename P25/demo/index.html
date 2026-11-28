@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="no">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<base href="../">
+<title>P25 Nordkjosfjellet innspill 25 | PALT</title>
+<meta name="description" content="P25 i PALTs 25 arealinnspill: Nordkjosfjellet innspill 25. Hele søknaden, kart, konsekvenser og vedlegg.">
+<style>
+:root{--bg:#f7f4ee;--card:#fff;--ink:#1b2a23;--muted:#55645b;--line:#e3ddd2;--red:#9e1b22;--green:#1e5a3c;--gold:#b8892b;--btn:#1e5a3c;--btnink:#fff}
+@media (prefers-color-scheme:dark){:root{--bg:#0f1714;--card:#17211d;--ink:#eef2ee;--muted:#a8b5ad;--line:#26332d;--red:#e0605f;--green:#5fbf8a;--gold:#e2b75c;--btn:#2f7d55;--btnink:#fff}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.wrap{max-width:560px;margin:0 auto;padding:0 16px 48px}
+.band{height:10px;background:repeating-linear-gradient(90deg,var(--red) 0 22px,var(--green) 22px 44px,var(--gold) 44px 52px)}
+.snow{text-align:center;color:var(--gold);letter-spacing:.6em;font-size:.95rem;margin:10px 0 0}
+.hero{position:relative;margin:12px 0 0;border-radius:16px;overflow:hidden}
+.hero img{width:100%;height:auto;display:block;min-height:220px;object-fit:cover}
+html,body{overflow-x:hidden}
+p,li,.btn span{overflow-wrap:anywhere}
+.hero .lbl{position:absolute;left:16px;bottom:14px;right:16px;color:#fff;text-shadow:0 2px 10px rgba(0,0,0,.7)}
+.hero .lbl b{display:block;font-size:1.65rem;line-height:1.15}
+.tag{display:inline-block;background:var(--red);color:#fff;font-weight:700;font-size:.8rem;letter-spacing:.06em;border-radius:99px;padding:3px 11px;margin-bottom:6px}
+h2{font-size:1.25rem;margin:30px 0 10px;display:flex;gap:8px;align-items:center}
+h2::before{content:"✦";color:var(--gold)}
+p{margin:0 0 12px}
+.lead{font-size:1.1rem;margin-top:18px}
+.btn{display:flex;align-items:center;gap:12px;width:100%;min-height:60px;margin:10px 0;padding:14px 18px;border-radius:16px;background:var(--btn);color:var(--btnink);text-decoration:none;font-weight:700;font-size:1.05rem}
+.btn small{display:block;font-weight:400;opacity:.85;font-size:.85rem}
+.btn.alt{background:var(--card);color:var(--ink);border:2px solid var(--line)}
+.btn:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.ico{font-size:1.5rem;width:30px;text-align:center}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 16px;margin:10px 0}
+video,figure img{width:100%;border-radius:14px;display:block;background:#000}
+figure{margin:12px 0}
+figcaption{color:var(--muted);font-size:.85rem;margin-top:6px}
+.warn{border-left:5px solid var(--red)}
+ul{padding-left:20px;margin:6px 0}
+li{margin:4px 0}
+.foot{color:var(--muted);font-size:.85rem;margin-top:34px;border-top:1px solid var(--line);padding-top:14px}
+.tag.wip{background:#6b7280}.note{color:var(--muted);font-size:.9rem}
+.motto{display:block;font-weight:700;color:var(--red);letter-spacing:.02em}
+.printbtn{border:0;cursor:pointer;font:inherit;text-align:left}
+.sok{margin-top:26px;border-top:3px solid var(--green);padding-top:6px}
+.sok-head{margin:8px 0 6px}.sok-til{font-size:.9rem;color:var(--muted);margin:0 0 8px}
+.sok-h1{font-size:1.45rem;line-height:1.2;margin:4px 0 8px}.sok-type,.sok-status{margin:0 0 6px}
+h2.sok-h2::before{content:none}h2.sok-h2{font-size:1.15rem;border-bottom:1px solid var(--line);padding-bottom:4px}
+.sok-t{width:100%;border-collapse:collapse;font-size:.95rem;margin:6px 0 10px}
+.sok-t th{text-align:left;vertical-align:top;width:34%;padding:6px 8px 6px 0;color:var(--muted);font-weight:600}
+.sok-t td{padding:6px 0;vertical-align:top}.sok-t tr{border-bottom:1px solid var(--line)}
+.m-man{background:#fde68a;color:#7c2d12;font-weight:700;padding:0 4px;border-radius:4px}
+.m-vur{background:#dbeafe;color:#1e3a8a;font-weight:700;padding:0 4px;border-radius:4px}
+.m-åpe{background:#ede9fe;color:#4c1d95;font-weight:700;padding:0 4px;border-radius:4px}
+.sok-fig{break-inside:avoid}
+.sok blockquote{margin:6px 0 10px;padding:6px 12px;border-left:4px solid var(--gold);background:var(--card);font-style:italic}
+.sok h4{margin:10px 0 4px;font-size:1rem}.sok-sign{margin-top:28px}
+@media print{
+ :root{--bg:#fff;--card:#fff;--ink:#000;--muted:#333;--line:#bbb}
+ body{background:#fff;color:#000;font:10.5pt/1.45 "Segoe UI",Arial,sans-serif}
+ .noprint,.band,.snow,video,.btn{display:none !important}
+ .wrap{max-width:none;padding:0}
+ .sok{margin:0;border:0}
+ h2.brk{break-before:page}
+ h2.sok-h2{break-after:avoid}
+ .sok-fig img{max-height:120mm;width:auto;max-width:100%;margin:0 auto;border-radius:0}
+ figure,tr,.card,.sok-sign{break-inside:avoid}
+ h3{break-after:avoid}
+ .card{border:1px solid #999;background:#fff}
+ a[href^="http"]::after,a[href^="mailto"]::after{content:" (" attr(href) ")";font-size:9pt;color:#333}
+ .m-man,.m-vur,.m-åpe{border:1px solid #000;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+ .foot{display:none !important}
+}
+</style>
+<style>@page{size:A4;margin:16mm 15mm 18mm 15mm;@bottom-center{content:"Innspill P25 · side " counter(page) " av " counter(pages);font:9pt system-ui,sans-serif;color:#444}}</style>
+</head>
+<body>
+<div class="band noprint" aria-hidden="true"></div>
+<div class="wrap">
+<p class="snow noprint" aria-hidden="true">❄ ❄ ❄</p>
+<div class="hero noprint"><img src="demo/web/hero.webp" width="1600" height="900" alt="Nordkjosfjellet innspill 25, illustrasjon eller foto fra innspillet"><div class="lbl"><span class="tag">P25 · UTKAST</span><b>Nordkjosfjellet innspill 25</b>Nordkjosfjellet, gnr. 4/2</div></div>
+<p class="lead noprint"><span class="motto">Fra tanke til whaow.</span> Mange spør hvordan man skal komme seg inn og ut av Nordkjosfjellet. Adkomst og transport utredes som eget steg, uten å binde areal for tidlig.</p>
+<button class="btn printbtn noprint" type="button" onclick="window.print()"><span class="ico">🖨</span><span>Skriv ut søknaden<small>Hele søknaden på A4, med kart og vedlegg</small></span></button>
+<a class="noprint btn alt" href="demo/P25_soknad_utskrift.pdf"><span class="ico">📄</span><span>Last ned søknaden som PDF<small>Samme innhold som utskriften</small></span></a>
+<article class="sok" aria-label="Søknaden"><header class="sok-head"><p class="sok-til">Til: Nordreisa kommune, Utvikling (plan og byggesak), Postboks 174, 9156 Storslett. postmottak@nordreisa.kommune.no</p><h1 class="sok-h1">P25: Nordkjosfjellet innspill 25</h1><p class="sok-type"><b>Spor D: notat uten areal.</b> Notat og vedlegg uten eget arealbeslag. Legges ved arealinnspillene eller sendes til politisk behandling.</p><p class="sok-status">Status: <b>UTKAST</b>, 28.11.2026. Ikke sendt.</p></header>
+<h2 class="sok-h2">1. Forslagsstiller og kontakt</h2><table class="sok-t"><tr><th>Forslagsstiller</th><td>Vivi-Ann Sandnes, PALT (Polar Arena Land Trust)</td></tr><tr><th>E-post</th><td>vivi-ann@polararena.no</td></tr><tr><th>Telefon</th><td>905 08 660</td></tr><tr><th>Grunneier</th><td>Ja, ifølge forslagsstiller. <span class="m-man">MANGLER</span>: grunnbok.</td></tr></table>
+<h2 class="sok-h2">2. Eiendom og gjeldende plan</h2><table class="sok-t"><tr><th>Eiendom</th><td>Gnr. 4 bnr. 2, Nordkjosveien 359, Nordkjosneset. 1 402 211 m² (alle teiger).</td></tr><tr><th>Gjeldende plan</th><td>Kommuneplanens arealdel 2014-2026, planID 19422007KPA. Ingen reguleringsplan.</td></tr><tr><th>Arealformål i dag</th><td>Status «nåværende». <span class="m-man">MANGLER</span>: formålsnavn.</td></tr><tr><th>Merknad</th><td>Om Reisa Fjæra er en del av 4/2, er ikke bekreftet (<span class="m-åpe">ÅPENT</span>).</td></tr></table>
+<h2 class="sok-h2">3. Hva det søkes om</h2><table class="sok-t"><tr><th>Type</th><td>Notat uten areal</td></tr><tr><th>Ønsket formål / tiltak</th><td>Et tilleggsinnspill for fjellområdet som fullfører de utforskende innspillene på Nordkjosfjellet (S15 P25, 15.09.2026). Hva tiltaket konkret er, står ikke i kildene. <span class="m-man">MANGLER</span>.</td></tr></table>
+<h2 class="sok-h2">4. Beskrivelse og begrunnelse</h2><p>Et tilleggsinnspill for fjellområdet som fullfører de utforskende innspillene på Nordkjosfjellet (S15 P25, 15.09.2026). Hva tiltaket konkret er, står ikke i kildene. <span class="m-man">MANGLER</span>.</p><p><b>Tiltaket:</b></p><ul><li>Følgeinnspill til P07, P12 og P17 (S15 P25, 15.09.2026).</li><li>Holdes fleksibelt i plan, studiespor (S15 P25, 15.09.2026).</li><li>Eiendom gnr. 4/2 (S13, 28.11.2026, P25 står i rapportens overskrift).</li><li>Visuelt grunnlag: bildet «Innspill 25 -1» (S15 P25, 15.09.2026). Innhold ikke kontrollert i denne runden.</li></ul><p><b>Begrunnelse og samfunnsnytte:</b></p><ul><li>Strategisk handlingsrom på lang sikt (S15 P25, 15.09.2026).</li><li>Samfunnsnytten for arbeidspakke 5 gjelder (S1, 03.09.2026).</li></ul><p><b>Neste steg:</b></p><ul><li>Parkeres i studieporteføljen til P07 er silet (S15 P25, 15.09.2026).</li><li>Kommunen bes vurdere området i arealplanen sammen med P07, P12 og P17 (S10, 01.11.2026).</li></ul><p><b>Tall (arbeidsanslag, ikke tilbud eller budsjett):</b></p><ul><li>Studie 5-60 MNOK, inntekt «studiefase», 1-5 jobber, modenhet 1/5 (S15 P25, 15.09.2026).</li></ul>
+<h2 class="sok-h2 brk">5. Kart</h2><figure class="sok-fig"><img src="demo/web/kart1.webp" width="1600" height="749" alt="Kart 1: Nordkjosen sone 3"><figcaption>Kart 1. Nordkjosen sone 3. Kilde: skjermbilde, kilden står i kilder.md.</figcaption></figure><figure class="sok-fig"><img src="demo/web/kart2.webp" width="1600" height="741" alt="Kart 2: PALT_presis_kartskisse_Kvaennes_Nordkjosnes_Storvik"><figcaption>Kart 2. PALT_presis_kartskisse_Kvaennes_Nordkjosnes_Storvik. Kilde: skjermbilde, kilden står i kilder.md.</figcaption></figure><figure class="sok-fig"><img src="demo/web/kart3.webp" width="1600" height="742" alt="Kart 3: Eiendom Gr.nr.4 Br.nr.2 - Tunnel Storvik og Kvænnes"><figcaption>Kart 3. Eiendom Gr.nr.4 Br.nr.2 - Tunnel Storvik og Kvænnes. Kilde: Norkart, kommunekart Nordreisa (søk på eiendom), målestokk i kartet.</figcaption></figure>
+<h2 class="sok-h2 brk">7. Konsekvenser og hensyn</h2><table class="sok-t"><tr><th>Kulturminner</th><td>Tre automatisk fredete: Lillesletta (hustuft), Rippisi&#x27;ida (kirkegrunn med mulige graver) og Russehula (heller med funn av menneskebein). Tre SEFRAK-bygg. Sametinget og Troms fylkeskommune må med tidlig.</td></tr><tr><th>Strandsone</th><td>Deler av eiendommen ligger i 100-metersbeltet.</td></tr><tr><th>Naturfare</th><td><span class="m-man">MANGLER</span>: skred og stormflo (NVE Atlas).</td></tr><tr><th>Reindrift</th><td>Flere årstidsbeiter og et oppsamlingsområde registrert.</td></tr><tr><th>Landbruk</th><td>I eller nær overflatedyrka og fulldyrka jord.</td></tr><tr><th>Naturmangfold</th><td>Krykkje (sterkt truet) observert 2020. Sørkjosen er et svært viktig bløtbunnsområde (DN-håndbok 19).</td></tr></table><p class="note">Kilde: Placepoint, rapporten «Regulering og områdeutnyttelse» (Kartverket, Riksantikvaren, Miljødirektoratet, Nibio, Landbruksdirektoratet, NVE), hentet 28.11.2026.</p>
+<h2 class="sok-h2">8. Vedlegg</h2><ol><li>Kart: Nordkjosen sone 3.png</li><li>Kart: PALT_presis_kartskisse_Kvaennes_Nordkjosnes_Storvik.png</li><li>Kart: Eiendom Gr.nr.4 Br.nr.2 - Tunnel Storvik og Kvænnes.png</li><li>Kilde: P25-nordkjosfjellet-input-25.html</li><li>Kilde: PP_4-2_regulering_2026-11-28.md</li><li>kilder.md (opprinnelse for alle filer)</li></ol>
+<h2 class="sok-h2">9. Det som fortsatt mangler</h2><div class="card warn"><ul><li>Formålsnavn</li><li>Skred og stormflo (NVE Atlas)</li></ul></div>
+<p class="sok-sign">Nordreisa, ____________ (dato)<br><br>______________________________<br>Vivi-Ann Sandnes, forslagsstiller</p>
+<h2 class="sok-h2">10. Avklaringer fra kildegjennomgangen 28.11.2026</h2>
+<p class="note">Funn fra kommunens egne dokumenter og PALTs kildefiler. Sitater fra kommunen er ordrett, med side. VURDERING er forslagsstillers egen vurdering.</p>
+<h3>Hva innspillet gjelder (fra plansjen)</h3><p><b>Kilder lest:</b> Samme pptx. Bildet med descr «Innspill 25 -1» er lysbilde 134, `ppt/media/image155.png`. Lysbilde 133 rett før (`image154.jpeg`) er en tekstplansje for prosjekt 25. Lysbilde 135 (`image156.png`) er et kart. Utpakket til `C:\Users\geira\AppData\Local\Temp\pptbilder\`. Bildeindeksen har lysbilde 134 som `AP05_Nordkjosfjellet\P25_Nordkjosfjellet_bane-transport_2026-08-29.png` («bruk», med merknad om at konseptnavnet ikke skal brukes offentlig). To eldre plansjer fra 19.08.2026 er merket «ikke bruk» fordi de har konseptnavnet. Tre reservebilder fra 27.10.2026 viser bane langs Nordkjosnes og i fjelltunnel (bare filnavn lest, bildene ikke sett).</p>
+<p>Konseptnavnet på plansjene er erstattet med [konseptnavnet] under.</p>
+<p><b>Plansjen (lysbilde 133), tydelig lesbar tekst</b></p>
+<ul>
+<li>Tittel: «Planinnspill til Nordreisa kommune, Prosjekt #25 [konseptnavnet]».</li>
+<li>«[konseptnavnet] er et konsept for en lett, helårs mobilitetskorridor i Nord-Norge, utviklet for å styrke helårsturisme, lokal og regional næring, logistikk og beredskap, basert på en knutepunkt- og node-modell.»</li>
+<li>«Prosjektet fremmes som et strategisk utredningstema, ikke som et ferdig utbyggingsprosjekt.»</li>
+<li>Formål: be kommunen «vurdere [konseptnavnet] som strategisk tema i planarbeid, delta i interkommunal dialog og utredning, sikre at eventuelle lokale muligheter vurderes vurderes tidlig og planfaglig» (dobbeltordet står i plansjen).</li>
+<li>«presenteres prinsipielt som en sammenhengende korridor fra Skibotn mot Finnmark/Kirkenes, med tilknytning til regionale inngangspunkt og lokale noder». Kartet «låser ikke trasé», «låser ikke teknologi», «medfører ingen utbyggingsforpliktelse».</li>
+<li>All tekst er lesbar og gir mening.</li>
+</ul>
+<p><b>Illustrasjonen (lysbilde 134, «Innspill 25 -1»)</b></p>
+<ul>
+<li>KI-illustrasjon i vinterlandskap med nordlys: et banekjøretøy på høy, søylebåret bane over fjord og skog, en stasjon med glassbygg, buss og biler. Under stasjonen en åpen fjelltunnel der containere fraktes på skinnegående vogner.</li>
+<li>Ingen lesbar tekst. Ingen vindturbiner.</li>
+</ul>
+<p><b>Kartet (lysbilde 135):</b> Overskrift med konseptnavnet og «(Maglev) Linjeforslag». Kartgrunnlaget er et vanlig nettkart med stedsnavn. En blå linje med punkter ser ut til å gå fra Muonio i Finland via indre Troms, Storslett-området, Alta, Lakselv og Honningsvåg til Tana bru, Kirkenes og Murmansk. Linjeføringen er lest av kartet: usikker.</p>
+<p><b>Hva tiltaket ser ut til å være</b></p>
+<ul>
+<li>P25 er i pptx-en innspill om å vurdere en helårs banekorridor (magnetbane) som strategisk utredningstema, med Nordkjosfjellet som mulig node for passasjerer og gods i tunnel. Sikkerhet: HØY for at dette er P25s innhold (plansjen er tydelig). LAV for hvor en eventuell node skal ligge: plansjen og illustrasjonen nevner ikke gnr. 4/2 eller Nordkjosfjellet. Bildeindeksen plasserer bildet under Nordkjosfjellet.</li>
+<li>VURDERING: Dette ser ut til å være samme sak som grovsilingens skjema 49 (gbnr. 12/1, sammendraget nevner Kvænnes-området som lokal node). Kommunen konkluderte at det «ikke [er] konkret arealinnspill/bestemmelser til rulleringen», men at det vil bli omtalt i plandokumentene (s. 211). P25 hører da hjemme i spor D, ikke som planinitiativ. Om noden er tenkt på Kvænnes (12/1) eller Nordkjosfjellet (4/2), må Geir avklare.</li>
+</ul>
+<p>---</p>
+<h3>Kilder til punkt 3, 4 og 4b</h3><table class="sok-t"><tr><th>S1</th><td>01 - Nytt\25 innspill til Arealplanen Nordreisa kommune - Innsendelse (Word) 2026-09.docx (hele dokumentet, særlig 4.2, 4.3, 4.5, 4.7, 4.8, tabell over tall og spor) (endret 03.09.2026)</td></tr><tr><th>S2</th><td>Kvænnes Utvikling\Innhold - Kvænnes Utvikling.md (oversikt, «Mangler for forprosjekt», «Prosjektområde», «Ekspropriasjon til gravlund») (endret 08.10.2026)</td></tr><tr><th>S3</th><td>Kvænnes Utvikling\Forprosjekt\Kvaennes_ECO_Park_Forprosjekt_2026-10.docx (endret 08.10.2026)</td></tr><tr><th>S4</th><td>Kvænnes Utvikling\Forprosjekt\Kvaennes_Utgraving_skipning_overslag_2026-10.docx (sammendrag og metode) (endret 08.10.2026)</td></tr><tr><th>S5</th><td>Kvænnes Utvikling\Forprosjekt\Kvaennes_ECO_Park_Intensjonsbrev_beredskap_UTKAST.docx (endret 08.10.2026)</td></tr><tr><th>S6</th><td>Kvænnes Utvikling\Dokumenter\PALT_Kvaennes_produkter_og_lonnsomhet_2026-10-30.docx (første del) (endret 30.10.2026)</td></tr><tr><th>S7</th><td>Kvænnes Utvikling\Presentasjoner\Kvaennes_forprosjekt_morene_og_signaturheller.pptx (endret 14.08.2026)</td></tr><tr><th>S8</th><td>Kvænnes Utvikling\Presentasjoner\Kvaennes_massebalanse_ressursbank.pptx (merk: volumtallet 1 350 000 m³ er erklært utgått i S3) (endret 14.08.2026)</td></tr><tr><th>S9</th><td>01 - Nytt\Nordkjosen-presentasjon\Mottakergrunnlag_Nordkjosen_2026-11-01.docx (internt, ikke for utsendelse) (endret 01.11.2026)</td></tr><tr><th>S10</th><td>01 - Nytt\Nordkjosen-presentasjon\Nordkjosen_Geitholmen_presentasjon_NO_2026-11-01_v3.pptx (med talenotater) (endret 01.11.2026)</td></tr><tr><th>S11</th><td>Nscale\PALT_Nordkjosfjellet_til_Nscale_2026-11-03_v2_NO.pdf (endret 03.11.2026)</td></tr><tr><th>S12</th><td>01 - Nytt\Beredskap 30.11\PALT_horingsinnspill-handlings-og-okonomiplan-2027-2030_2026-11-27.docx (UTKAST, IKKE SENDT) (endret 28.11.2026)</td></tr><tr><th>S13</th><td>02 - PALT\Soknader-25-innspill\Placepoint\PP_4-2_regulering_2026-11-28.md (endret 28.11.2026)</td></tr><tr><th>S14</th><td>02 - PALT\Soknader-25-innspill\Placepoint\PP_12-1_regulering_2026-11-28.md (endret 28.11.2026)</td></tr><tr><th>S15</th><td>01 - Nytt\25 Innspill\clicksites-sub-fix\ sidene P04, P07, P10, P12, P14, P15, P16, P17, P18, P19, P20, P21, P25 (engelsk tekst) (endret 15.09.2026)</td></tr></table></article>
+<section class="noprint"><h2>Video</h2>
+<div class="card"><p style="margin:0">🎬 <b>Video kommer.</b> Presentasjonen lages først, og Geir godkjenner den før stemme og video.</p></div>
+<h2>Kontakt</h2><a class="btn" href="mailto:vivi-ann@polararena.no"><span class="ico">✉</span><span>Vivi-Ann Sandnes, PALT<small>vivi-ann@polararena.no</small></span></a><a class="btn alt" href="tel:+4790508660"><span class="ico">☎</span><span>Ring 905 08 660</span></a></section>
+<p class="foot">Utkast fra PALT (Polar Arena Land Trust), 28.11.2026. Ikke sendt til kommunen. Kildene står i kilder.md i mappen «P25 Nordkjosfjellet innspill 25».</p>
+</div>
+</body>
+</html>
