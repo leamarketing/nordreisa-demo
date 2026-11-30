@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="no">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<base href="../">
+<title>P07 Grottebolig og server i fjellet | PALT</title>
+<meta name="description" content="P07 i PALTs 25 arealinnspill: Grottebolig og server i fjellet. Hele søknaden, kart, konsekvenser og vedlegg.">
+<style>
+:root{--bg:#f7f4ee;--card:#fff;--ink:#1b2a23;--muted:#55645b;--line:#e3ddd2;--red:#9e1b22;--green:#1e5a3c;--gold:#b8892b;--btn:#1e5a3c;--btnink:#fff}
+@media (prefers-color-scheme:dark){:root{--bg:#0f1714;--card:#17211d;--ink:#eef2ee;--muted:#a8b5ad;--line:#26332d;--red:#e0605f;--green:#5fbf8a;--gold:#e2b75c;--btn:#2f7d55;--btnink:#fff}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.wrap{max-width:560px;margin:0 auto;padding:0 16px 48px}
+.band{height:10px;background:repeating-linear-gradient(90deg,var(--red) 0 22px,var(--green) 22px 44px,var(--gold) 44px 52px)}
+.snow{text-align:center;color:var(--gold);letter-spacing:.6em;font-size:.95rem;margin:10px 0 0}
+.hero{position:relative;margin:12px 0 0;border-radius:16px;overflow:hidden}
+.hero img{width:100%;height:auto;display:block;min-height:220px;object-fit:cover}
+html,body{overflow-x:hidden}
+p,li,.btn span{overflow-wrap:anywhere}
+.hero .lbl{position:absolute;left:16px;bottom:14px;right:16px;color:#fff;text-shadow:0 2px 10px rgba(0,0,0,.7)}
+.hero .lbl b{display:block;font-size:1.65rem;line-height:1.15}
+.tag{display:inline-block;background:var(--red);color:#fff;font-weight:700;font-size:.8rem;letter-spacing:.06em;border-radius:99px;padding:3px 11px;margin-bottom:6px}
+h2{font-size:1.25rem;margin:30px 0 10px;display:flex;gap:8px;align-items:center}
+h2::before{content:"✦";color:var(--gold)}
+p{margin:0 0 12px}
+.lead{font-size:1.1rem;margin-top:18px}
+.btn{display:flex;align-items:center;gap:12px;width:100%;min-height:60px;margin:10px 0;padding:14px 18px;border-radius:16px;background:var(--btn);color:var(--btnink);text-decoration:none;font-weight:700;font-size:1.05rem}
+.btn small{display:block;font-weight:400;opacity:.85;font-size:.85rem}
+.btn.alt{background:var(--card);color:var(--ink);border:2px solid var(--line)}
+.btn:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.ico{font-size:1.5rem;width:30px;text-align:center}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 16px;margin:10px 0}
+video,figure img{width:100%;border-radius:14px;display:block;background:#000}
+figure{margin:12px 0}
+figcaption{color:var(--muted);font-size:.85rem;margin-top:6px}
+.warn{border-left:5px solid var(--red)}
+ul{padding-left:20px;margin:6px 0}
+li{margin:4px 0}
+.foot{color:var(--muted);font-size:.85rem;margin-top:34px;border-top:1px solid var(--line);padding-top:14px}
+.tag.wip{background:#6b7280}.note{color:var(--muted);font-size:.9rem}
+.motto{display:block;font-weight:700;color:var(--red);letter-spacing:.02em}
+.printbtn{border:0;cursor:pointer;font:inherit;text-align:left}
+.sok{margin-top:26px;border-top:3px solid var(--green);padding-top:6px}
+.sok-head{margin:8px 0 6px}.sok-til{font-size:.9rem;color:var(--muted);margin:0 0 8px}
+.sok-h1{font-size:1.45rem;line-height:1.2;margin:4px 0 8px}.sok-type,.sok-status{margin:0 0 6px}
+h2.sok-h2::before{content:none}h2.sok-h2{font-size:1.15rem;border-bottom:1px solid var(--line);padding-bottom:4px}
+.sok-t{width:100%;border-collapse:collapse;font-size:.95rem;margin:6px 0 10px}
+.sok-t th{text-align:left;vertical-align:top;width:34%;padding:6px 8px 6px 0;color:var(--muted);font-weight:600}
+.sok-t td{padding:6px 0;vertical-align:top}.sok-t tr{border-bottom:1px solid var(--line)}
+.m-man{background:#fde68a;color:#7c2d12;font-weight:700;padding:0 4px;border-radius:4px}
+.m-vur{background:#dbeafe;color:#1e3a8a;font-weight:700;padding:0 4px;border-radius:4px}
+.m-åpe{background:#ede9fe;color:#4c1d95;font-weight:700;padding:0 4px;border-radius:4px}
+.sok-fig{break-inside:avoid}
+.sok blockquote{margin:6px 0 10px;padding:6px 12px;border-left:4px solid var(--gold);background:var(--card);font-style:italic}
+.sok h4{margin:10px 0 4px;font-size:1rem}.sok-sign{margin-top:28px}
+@media print{
+ :root{--bg:#fff;--card:#fff;--ink:#000;--muted:#333;--line:#bbb}
+ body{background:#fff;color:#000;font:10.5pt/1.45 "Segoe UI",Arial,sans-serif}
+ .noprint,.band,.snow,video,.btn{display:none !important}
+ .wrap{max-width:none;padding:0}
+ .sok{margin:0;border:0}
+ h2.brk{break-before:page}
+ h2.sok-h2{break-after:avoid}
+ .sok-fig img{max-height:120mm;width:auto;max-width:100%;margin:0 auto;border-radius:0}
+ figure,tr,.card,.sok-sign{break-inside:avoid}
+ h3{break-after:avoid}
+ .card{border:1px solid #999;background:#fff}
+ a[href^="http"]::after,a[href^="mailto"]::after{content:" (" attr(href) ")";font-size:9pt;color:#333}
+ .m-man,.m-vur,.m-åpe{border:1px solid #000;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+ .foot{display:none !important}
+}
+</style>
+<style>@page{size:A4;margin:16mm 15mm 18mm 15mm;@bottom-center{content:"Innspill P07 · side " counter(page) " av " counter(pages);font:9pt system-ui,sans-serif;color:#444}}</style>
+</head>
+<body>
+<div class="band noprint" aria-hidden="true"></div>
+<div class="wrap">
+<p class="snow noprint" aria-hidden="true">❄ ❄ ❄</p>
+<div class="hero noprint"><img src="demo/web/hero.webp" width="1600" height="900" alt="Grottebolig og server i fjellet, illustrasjon eller foto fra innspillet"><div class="lbl"><span class="tag">P07 · UTKAST</span><b>Grottebolig og server i fjellet</b>Nordkjosfjellet, gnr. 4/2</div></div>
+<p class="lead noprint"><span class="motto">Fra tanke til whaow.</span> Mange tenker at fjellet bare er noe man ser på. Inne i fjellet kan det bli plass til trygge anlegg, skjermet og kjølt av naturen selv.</p>
+<button class="btn printbtn noprint" type="button" onclick="window.print()"><span class="ico">🖨</span><span>Skriv ut søknaden<small>Hele søknaden på A4, med kart og vedlegg</small></span></button>
+<a class="noprint btn alt" href="demo/P07_soknad_utskrift.pdf"><span class="ico">📄</span><span>Last ned søknaden som PDF<small>Samme innhold som utskriften</small></span></a>
+<article class="sok" aria-label="Søknaden"><header class="sok-head"><p class="sok-til">Til: Nordreisa kommune, Utvikling (plan og byggesak), Postboks 174, 9156 Storslett. postmottak@nordreisa.kommune.no</p><h1 class="sok-h1">P07: Grottebolig og server i fjellet</h1><p class="sok-type"><b>Spor C: planinitiativ.</b> Planinitiativ og forespørsel om oppstartsmøte for detaljregulering, plan- og bygningsloven § 12-8. Krever fagkyndig plankonsulent.</p><p class="sok-status">Status: <b>UTKAST</b>, 28.11.2026. Ikke sendt.</p></header>
+<h2 class="sok-h2">1. Forslagsstiller og kontakt</h2><table class="sok-t"><tr><th>Forslagsstiller</th><td>Vivi-Ann Sandnes, PALT (Polar Arena Land Trust)</td></tr><tr><th>E-post</th><td>vivi-ann@polararena.no</td></tr><tr><th>Telefon</th><td>905 08 660</td></tr><tr><th>Grunneier</th><td>Ja, ifølge forslagsstiller. <span class="m-man">MANGLER</span>: grunnbok.</td></tr></table>
+<h2 class="sok-h2">2. Eiendom og gjeldende plan</h2><table class="sok-t"><tr><th>Eiendom</th><td>Gnr. 4 bnr. 2, Nordkjosveien 359, Nordkjosneset. 1 402 211 m² (alle teiger).</td></tr><tr><th>Gjeldende plan</th><td>Kommuneplanens arealdel 2014-2026, planID 19422007KPA. Ingen reguleringsplan.</td></tr><tr><th>Arealformål i dag</th><td>Status «nåværende». <span class="m-man">MANGLER</span>: formålsnavn.</td></tr><tr><th>Merknad</th><td>Om Reisa Fjæra er en del av 4/2, er ikke bekreftet (<span class="m-åpe">ÅPENT</span>).</td></tr></table>
+<h2 class="sok-h2">3. Hva det søkes om</h2><table class="sok-t"><tr><th>Type</th><td>Planinitiativ</td></tr><tr><th>Ønsket formål / tiltak</th><td>Overnatting i fjell kombinert med et digitalt lag og et serveranlegg i fjellhaller på Nordkjosfjellet, som første del av Nordkjosfjellet-programmet (S15 P07, 15.09.2026; S11, 03.11.2026). Innspillet er det minst modne i porteføljen, med modenhet 1 av 5 (S15 P07, 15.09.2026).</td></tr></table>
+<h2 class="sok-h2">4. Beskrivelse og begrunnelse</h2><p>Overnatting i fjell kombinert med et digitalt lag og et serveranlegg i fjellhaller på Nordkjosfjellet, som første del av Nordkjosfjellet-programmet (S15 P07, 15.09.2026; S11, 03.11.2026). Innspillet er det minst modne i porteføljen, med modenhet 1 av 5 (S15 P07, 15.09.2026).</p><p><b>Tiltaket:</b></p><ul><li>Grottebolig og digitalt/WEB3-opplevelseslag i fjellet, beskrevet som et pilotkonsept (S15 P07, 15.09.2026).</li><li>Serveranlegg/datasenter i fjellhaller: forslag til en mulig datasenteraktør om å starte på 30 MW, med en studie som viser veien til 120 MW (S11, 03.11.2026).</li><li>Fjellhaller ca. 0,25 km² i et samlet fjellanlegg på ca. 0,65 km², med tunnel fra E6 til Nordkjosnes på 4,54 km (S11, 03.11.2026). S10 oppgir 4,47 km til E6 og 2,52 km mot Indre Storvik (S10, 01.11.2026). Målene er lest av kartskisse og ikke innmålt (S10, 01.11.2026; S11, 03.11.2026).</li><li>Sjøvannskjøling: ca. 0,7 m³/s ved 30 MW, lukket krets mot IT-utstyret og varmevekslere mot sjøen. Sjøtemperatur, inntak og utslipp er ikke målt (S11, 03.11.2026).</li><li>Egen kraft: kraftmoduler à 10 MW og LNG med båt fra Melkøya, lager på Geitholmen (S11, 03.11.2026). Dette er en del av det samlede energikonseptet, ikke av selve P07 i september-innsendelsen (S10, 01.11.2026).</li><li>Faser: trinn 1 (5-10 år) dypvannskai, tunnel til E6, kraft og fryselager. Trinn 2 (10-15 år) datasenter og beredskapssenter (S10, 01.11.2026). Forslaget til datasenteraktøren legger datasenteret i første byggetrinn (S11, 03.11.2026). Rekkefølgen er altså ikke avklart (S9, 01.11.2026: «Trinn 1 mangler kunde for kraften»).</li></ul><p><b>Begrunnelse og samfunnsnytte:</b></p><ul><li>Mulig digital og beredskapsmessig regional rolle, utnytter kaldt klima og skjermet fjellanlegg (S1, 03.09.2026).</li><li>Ca. 30 MW kan gi 30 til 40 faste jobber, slik PALT oppfattet innlegget fra datasenterutvikleren på seminaret 20.10.2026 (S11, 03.11.2026).</li><li>Kan starte utenfor nettkøen: Statnett har satt nye reservasjoner over 5 MW nord for Svartisen på vent (S10, 01.11.2026; S11, 03.11.2026).</li><li>Unik attraksjon og kompetanse innen nisjereiseliv (S15 P07, 15.09.2026).</li></ul><p><b>Neste steg:</b></p><ul><li>Innsendelsen: konseptvalgutredning, ingen trasé eller investeringsramme låses nå (S1, 03.09.2026).</li><li>Nettsiden: mulighetsstudie og konsekvenssiling (S15 P07, 15.09.2026).</li><li>Overfor datasenteraktøren: teknisk kontakt, kravark for ny lokasjon og befaring (S11, 03.11.2026).</li><li>Overfor kommunen: skriftlig status for de 25 innspillene og vurdering av området i arealplanen (P07, P12, P17, P25) (S10, 01.11.2026).</li></ul>
+<h2 class="sok-h2 brk">4b. Planinitiativ etter forskrift om behandling av private forslag til detaljregulering § 1</h2><p class="note">Planinitiativet skal utarbeides av fagkyndig plankonsulent før det sendes (jf. kommunens svar 24.10.2025, ref. 25/1541-10). Dette er forslagsstillers grunnlag til den jobben.</p><table class="sok-t"><tr><th>Formål med planen</th><td><span class="m-man">MANGLER</span> som planformål. Kildene beskriver bare tiltaket (fjellanlegg, overnatting, serveranlegg).</td></tr><tr><th>Planområdet, og om det skal gjelde mer enn tiltaket</th><td>Eiendommen gnr. 4 bnr. 2, ca. 1 402 211 m² (S13, 28.11.2026). Tiltaket er knyttet til P12 (kai og fjellanlegg), P17 og P25 (S15 P07, 15.09.2026). <span class="m-vur">VURDERING</span>: planområdet bør trolig omfatte felles adkomsttunnel og fjellanlegg sammen med P12. Avgrensning <span class="m-man">MANGLER</span>.</td></tr><tr><th>Planlagt bebyggelse, anlegg og andre tiltak</th><td>fjellhaller, tunnel fra E6, tunnelarm mot Indre Storvik, serveranlegg, grottebolig (S10, 01.11.2026; S11, 03.11.2026; S15 P07, 15.09.2026). Kraftverk og trafo ved tunnelportal er vist i skisse (S11, 03.11.2026).</td></tr><tr><th>Utbyggingsvolum og byggehøyder</th><td>fjellhaller ca. 0,25 km², fjellanlegg ca. 0,65 km² (S11, 03.11.2026). Byggehøyder og antall overnattingsenheter <span class="m-man">MANGLER</span>.</td></tr><tr><th>Funksjonell og miljømessig kvalitet</th><td>PUE 1,08 til 1,15 oppgitt for tilsvarende fjell- og sjøanlegg (Lefdal), PUE 1,15 er PALTs antakelse (S11, 03.11.2026). Spillvarme kan gå til veksthus, badeland og bygg, ingen avtaler (S11, 03.11.2026). Ellers <span class="m-man">MANGLER</span>.</td></tr><tr><th>Virkning på og tilpasning til landskap og omgivelser</th><td>anlegget plasseres på øy og i fjell med minst mulig synlig inngrep (S10, 01.11.2026). Landskapsanalyse <span class="m-man">MANGLER</span>.</td></tr><tr><th>Forholdet til kommuneplan, reguleringsplaner og andre planer</th><td>KPA: ett område med status «nåværende», formålsnavn vises ikke, <span class="m-man">MANGLER</span> (S13, 28.11.2026). S11 sier at området er LNFR (S11, 03.11.2026, om Geitholmen og kai). Ingen reguleringsplan (S13, 28.11.2026). Kystsoneplanen for Kvænangen, Nordreisa og Skjervøy: ingen omtale av Nordkjosen eller Geitholmen funnet i planbeskrivelsen, plankartet ikke kontrollert, endelig vedtak ikke funnet (S9, 01.11.2026). Kommuneplanens samfunnsdel 2024 nevner ikke PALT (S1, 03.09.2026).</td></tr><tr><th>Vesentlige interesser som berøres</th><td>tre automatisk fredete kulturminner på eiendommen: Lillesletta (hustuft), Rippisi&#x27;ida (kirkegrunn med mulige graver) og Russehula (heller med funn av menneskebein) (S13, 28.11.2026). Krykkje (sterkt truet) observert 2020, heipiplerke og orrfugl (S13, 28.11.2026). Reindrift: flere årstidsbeiter og et oppsamlingsområde (S13, 28.11.2026). Stedsnavnet njárga tyder på samisk område (S10, 01.11.2026). 100-metersbeltet langs sjø og vassdrag (S13, 28.11.2026). Reisautløpet naturreservat og Ramsar-område ca. 0,4-2 km unna (S10, 01.11.2026).</td></tr><tr><th>Samfunnssikkerhet (ROS)</th><td>ROS er ikke gjort (S9, 01.11.2026). Gass skal ikke inn i fjellet eller vegtunnelene (S10, 01.11.2026). Storulykke, skred og stormflo må vurderes (S9, 01.11.2026). Naturfare er ikke del av Placepoint-rapporten (S13, 28.11.2026). Geologi <span class="m-man">MANGLER</span> (S11, 03.11.2026).</td></tr><tr><th>Offentlige organer og andre som skal varsles</th><td>Sametinget og Troms fylkeskommune tidlig (S13, 28.11.2026). Statsforvalteren i Troms og Finnmark, NVE, DSB, Kystverket, Miljødirektoratet, Fiskeridirektoratet, Statnett og lokalt nettselskap (S10, 01.11.2026). Reinbeitedistriktet (navn <span class="m-man">MANGLER</span>), Nordreisa Kvens- og Finsk forening (S9, 01.11.2026). Statens vegvesen for tunnel fra E6: <span class="m-vur">VURDERING</span>, ikke nevnt for P07 i kildene. Naboer og grunneiere: <span class="m-man">MANGLER</span>.</td></tr><tr><th>Samarbeid og medvirkning</th><td>samisk side møtes med dialog før presentasjon, «lytt først, og la svarene kunne endre planen» (S9, 01.11.2026). Felles forprosjekt med kommune, fylke og sektormyndigheter (S10, 01.11.2026). Ungdomsrådet og naboer er ikke hørt (S9, 01.11.2026).</td></tr><tr><th>Konsekvensutredning</th><td>kildene sier ikke noe direkte for P07. Nettsiden ber om konsekvenssiling (S15 P07, 15.09.2026). <span class="m-vur">VURDERING</span>: med fjellanlegg, tunnel og nærhet til fredete kulturminner og naturreservat er det sannsynlig at kommunen krever KU. Må avklares i oppstartsmøtet.</td></tr></table>
+<h2 class="sok-h2 brk">5. Kart</h2><figure class="sok-fig"><img src="demo/web/kart1.webp" width="1600" height="749" alt="Kart 1: Nordkjosen sone 3"><figcaption>Kart 1. Nordkjosen sone 3. Kilde: skjermbilde, kilden står i kilder.md.</figcaption></figure><figure class="sok-fig"><img src="demo/web/kart2.webp" width="1600" height="741" alt="Kart 2: PALT_presis_kartskisse_Kvaennes_Nordkjosnes_Storvik"><figcaption>Kart 2. PALT_presis_kartskisse_Kvaennes_Nordkjosnes_Storvik. Kilde: skjermbilde, kilden står i kilder.md.</figcaption></figure><figure class="sok-fig"><img src="demo/web/kart3.webp" width="1600" height="742" alt="Kart 3: Eiendom Gr.nr.4 Br.nr.2 - Tunnel Storvik og Kvænnes"><figcaption>Kart 3. Eiendom Gr.nr.4 Br.nr.2 - Tunnel Storvik og Kvænnes. Kilde: Norkart, kommunekart Nordreisa (søk på eiendom), målestokk i kartet.</figcaption></figure>
+<h2 class="sok-h2">6. Illustrasjoner</h2><figure class="sok-fig"><img src="demo/web/bilde1.webp" width="1600" height="900" alt="midnattssol over nordreisa gjennom panoramavindu_2026 10 23"><figcaption>Konseptillustrasjon, ikke målbar og ikke juridisk bindende (illustrasjon 1).</figcaption></figure><figure class="sok-fig"><img src="demo/web/bilde2.webp" width="1600" height="900" alt="nordlys over nordreisa fra hotellrommet_2026 10 23"><figcaption>Konseptillustrasjon, ikke målbar og ikke juridisk bindende (illustrasjon 2).</figcaption></figure><figure class="sok-fig"><img src="demo/web/bilde3.webp" width="1600" height="707" alt="fjellkrona hotell over fjorden 1bx_2026 10 23"><figcaption>Konseptillustrasjon, ikke målbar og ikke juridisk bindende (illustrasjon 3).</figcaption></figure>
+<h2 class="sok-h2 brk">7. Konsekvenser og hensyn</h2><table class="sok-t"><tr><th>Kulturminner</th><td>Tre automatisk fredete: Lillesletta (hustuft), Rippisi&#x27;ida (kirkegrunn med mulige graver) og Russehula (heller med funn av menneskebein). Tre SEFRAK-bygg. Sametinget og Troms fylkeskommune må med tidlig.</td></tr><tr><th>Strandsone</th><td>Deler av eiendommen ligger i 100-metersbeltet.</td></tr><tr><th>Naturfare</th><td><span class="m-man">MANGLER</span>: skred og stormflo (NVE Atlas).</td></tr><tr><th>Reindrift</th><td>Flere årstidsbeiter og et oppsamlingsområde registrert.</td></tr><tr><th>Landbruk</th><td>I eller nær overflatedyrka og fulldyrka jord.</td></tr><tr><th>Naturmangfold</th><td>Krykkje (sterkt truet) observert 2020. Sørkjosen er et svært viktig bløtbunnsområde (DN-håndbok 19).</td></tr></table><p class="note">Kilde: Placepoint, rapporten «Regulering og områdeutnyttelse» (Kartverket, Riksantikvaren, Miljødirektoratet, Nibio, Landbruksdirektoratet, NVE), hentet 28.11.2026.</p>
+<h2 class="sok-h2">8. Vedlegg</h2><ol><li>Kart: Nordkjosen sone 3.png</li><li>Kart: PALT_presis_kartskisse_Kvaennes_Nordkjosnes_Storvik.png</li><li>Kart: Eiendom Gr.nr.4 Br.nr.2 - Tunnel Storvik og Kvænnes.png</li><li>Kilde: P07-cave-lodging-web3-in-the-mountain.html</li><li>Kilde: PP_4-2_regulering_2026-11-28.md</li><li>kilder.md (opprinnelse for alle filer)</li></ol>
+<h2 class="sok-h2">9. Det som fortsatt mangler</h2><div class="card warn"><ul><li>Formålsnavn</li><li>Skred og stormflo (NVE Atlas)</li><li>Planinitiativ: Formål med planen</li><li>Planinitiativ: Planområdet, og om det skal gjelde mer enn tiltaket</li><li>Planinitiativ: Utbyggingsvolum og byggehøyder</li><li>Planinitiativ: Funksjonell og miljømessig kvalitet</li><li>Planinitiativ: Virkning på og tilpasning til landskap og omgivelser</li><li>Planinitiativ: Forholdet til kommuneplan, reguleringsplaner og andre planer</li><li>Planinitiativ: Samfunnssikkerhet (ROS)</li><li>Planinitiativ: Offentlige organer og andre som skal varsles</li><li>Alle spor C: planformål, byggehøyder, planavgrensning, ROS, medvirkningsplan og rådighet over grunn (avtale med grunneier og festere).</li><li>Godkjenningspapirer for fagkyndige (plankonsulent, geotekniker) ettersendes når foretak er valgt</li></ul></div>
+<p class="sok-sign">Nordreisa, ____________ (dato)<br><br>______________________________<br>Vivi-Ann Sandnes, forslagsstiller</p>
+</article>
+<section class="noprint"><h2>Video</h2>
+<div class="card"><p style="margin:0">🎬 <b>Video kommer.</b> Presentasjonen lages først.</p></div>
+<h2>Presentasjon</h2>
+
+
+<h2>Kontakt</h2><a class="btn" href="mailto:vivi-ann@polararena.no"><span class="ico">✉</span><span>Vivi-Ann Sandnes, PALT<small>vivi-ann@polararena.no</small></span></a><a class="btn alt" href="tel:+4790508660"><span class="ico">☎</span><span>Ring 905 08 660</span></a></section>
+<p class="foot">Utkast fra PALT (Polar Arena Land Trust), 28.11.2026. Ikke sendt til kommunen. Kildene står i kilder.md i mappen «P07 Grottebolig og server i fjellet».</p>
+</div>
+<script>
+(function(){
+  var K='palt_tilgang',P='CLC17';
+  if(sessionStorage.getItem(K)==='ja')return;
+  var o=document.createElement('div');o.id='pg';
+  o.innerHTML='<div style="max-width:360px;margin:0 auto;padding:20px;text-align:center">'
+  +'<p style="font-size:1.3em;font-weight:700;margin:0 0 8px">PALT: 25 arealinnspill</p>'
+  +'<p style="margin:0 0 16px;color:#556">Denne siden er kun for inviterte.<br>Skriv inn passordet du har f\u00e5tt.</p>'
+  +'<input id="pw" type="password" placeholder="Passord" autocomplete="off" '
+  +'style="width:100%;padding:12px;font-size:16px;border:2px solid #ccc;border-radius:10px;box-sizing:border-box;text-align:center">'
+  +'<button id="pwb" style="margin-top:12px;padding:12px 32px;font-size:16px;border:0;border-radius:10px;'
+  +'background:#1e5a3c;color:#fff;cursor:pointer;font-weight:700">G\u00e5 inn</button>'
+  +'<p id="pwe" style="color:#c33;margin:8px 0 0;display:none">Feil passord.</p></div>';
+  o.style.cssText='position:fixed;inset:0;z-index:99999;background:#f7f4ee;display:flex;align-items:center;justify-content:center;font-family:system-ui,sans-serif';
+  document.body.appendChild(o);document.body.style.overflow='hidden';
+  function c(){var v=document.getElementById('pw').value.trim();
+    if(v===P){sessionStorage.setItem(K,'ja');o.remove();document.body.style.overflow='';}
+    else{document.getElementById('pwe').style.display='block';document.getElementById('pw').value='';document.getElementById('pw').focus();}}
+  document.getElementById('pwb').onclick=c;
+  document.getElementById('pw').onkeydown=function(e){if(e.key==='Enter')c();};
+  document.getElementById('pw').focus();
+})();
+</script>
+</body>
+</html>
